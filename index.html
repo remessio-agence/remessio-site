@@ -116,6 +116,21 @@ footer{padding:18px 0 84px}footer .wrap{gap:6px}
 a,button,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .im{position:relative;overflow:hidden}.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}.im img.on{opacity:1}.exp .o{font-style:normal}
 .btn:active,.choix button:active,#dem .ch:active,#dem .x:active{transform:scale(.96)}.btn-dark:active{background:#4b3a66}.choix button:active{background:var(--lilas);color:var(--ink)}#dem .ch:active{background:var(--lilas)}nav a:active,summary:active,.contact a:active{color:var(--mauve);opacity:1}
+/* souris : fond mauve derrière l'écriture, 27 déc. 2026 */
+@media (hover:hover) and (pointer:fine){
+nav a,.btn,.choix button,#dem .ch,#dem .x,details.q summary,.contact a,footer a{transition:background-color .12s,color .12s,box-shadow .12s}
+nav a{border-radius:99px}
+nav a:hover{background:var(--lilas);color:var(--ink);opacity:1;box-shadow:0 0 0 7px var(--lilas)}
+.btn-dark:hover{background:#6535E0;color:#fff}
+.btn-link:hover{background:var(--lilas);color:var(--ink);text-decoration:none}
+.choix button:hover,.choix button[aria-pressed=true]:hover{background:#6535E0;color:#fff;border-color:#6535E0}
+#dem .ch:hover{background:#6535E0;color:#fff}#dem .ch:hover span{color:#fff}
+#dem .x:hover{background:var(--lilas);border-radius:50%}
+details.q summary:hover{color:#6535E0}
+.contact a{border-radius:10px}.contact a:hover{background:var(--lilas);color:var(--ink)}
+footer a:hover{background:var(--lilas);color:var(--ink);border-radius:6px;box-shadow:0 0 0 4px var(--lilas)}
+}
+@media (max-width:640px) and (hover:hover){nav a:hover{box-shadow:none}}
 </style>
 <!-- Brevo Conversations -->
 <script>
